@@ -13,6 +13,11 @@ review shows real manifest evidence for TypeScript and Vite and was captured bef
 adding the suggestions. Nothing was installed, no output links were opened, no model
 requests were made and nothing was published.
 
+The Readiness fixture intentionally has no lockfile, installed packages or local environment
+file, so the findings in the `readiness` images (missing lockfile, missing `.gitignore` and
+uninstalled dependencies) are real findings for that fixture, produced without running any
+project commands.
+
 **These ten images are edited in two ways, and in no other way:**
 
 - The text of a local folder path was replaced with `C:\Projects` (the Save location field
